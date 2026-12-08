@@ -1,4 +1,4 @@
-// Everything (HTML elements and CSS) is created from JavaScript
+
 document.body.style.fontFamily = 'Arial, sans-serif';
 document.body.style.background = '#f0f0f0';
 
